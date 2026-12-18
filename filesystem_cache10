@@ -1,0 +1,13 @@
+6d3b77f294a95ad2bb592a87da89201d
+::res://::1797628315
+export_presets.cfg::TextFile::-1::1797628243::0::1::::<><><>0<>0<><>::
+harbor.jpg::CompressedTexture2D::799407259523471089::1797628243::1797628246::1::::<><><>0<>0<>ca45ef9bc1dcd138df7c1a99ba42ac8b<>res://.godot/imported/harbor.jpg-8f8cf1ac036e9fc78ea3fbbe9ffbf2ae.ctex::
+launcher.gd::GDScript::6429496738893315054::1797628256::0::1::::<>Control<><>0<>0<><>::
+Launcher.tscn::PackedScene::-1::1797628243::0::1::::<><><>0<>0<><>::res://launcher.gd
+lines.json::JSON::-1::1797628210::0::1::::<><><>0<>0<><>::
+main.gd::GDScript::2819306205346023130::1797628307::0::1::::<>Node3D<><>0<>0<><>::
+Main.tscn::PackedScene::-1::1797627838::0::1::::<><><>0<>0<><>::res://main.gd
+menu.json::JSON::-1::1797628335::0::1::::<><><>0<>0<><>::
+regression.gd::GDScript::4322396162336221694::1797628315::0::1::::<>SceneTree<><>0<>0<><>::
+repair.gd::GDScript::3678487426254226562::1797628307::0::1::::<>RefCounted<><>0<>0<><>::
+yard.gd::GDScript::1490578111522179253::1797628307::0::1::::<>Node3D<><>0<>0<><>::

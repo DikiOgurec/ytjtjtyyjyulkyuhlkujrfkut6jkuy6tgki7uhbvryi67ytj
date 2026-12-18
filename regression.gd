@@ -1,0 +1,62 @@
+extends SceneTree
+func _initialize():call_deferred('verify')
+func verify():
+ var game=load('res://Main.tscn').instantiate()
+ root.add_child(game)
+ await process_frame
+ var probe=game.Repair.new()
+ probe.sample(6.0,false,true)
+ assert(probe.coolant>88 and probe.pressure_drop>0.2)
+ game.player=Vector3(0,0,10)
+ for stage in [0,1,2,12]:
+  game.repair.step=stage
+  game.navigate()
+  assert(game.path_points.size()>0)
+  for frame in range(1500):
+   game._process(0.025)
+   if game.path_points.is_empty():break
+  assert(game.nearby())
+ print('PASS: navigation and failed load probe')
+ for lang in range(3):
+  game.lang=lang
+  game.repair=game.Repair.new()
+  game.update_world()
+  game.player=Vector3(-2,0,4)
+  game.interact()
+  game.choose(0)
+  game.player=Vector3(-7,0,-6)
+  game.interact()
+  game.choose(0)
+  for i in range(10):assert(game.yard.can_walk(Vector3(2.5+0.5*i,0,1.5)))
+  game.player=Vector3(10,0,-2)
+  game.interact()
+  game.choose(0)
+  game.choose(0)
+  assert(game.repair.step==3)
+  for n in [1,0,1,1]:game.choose(n)
+  assert(game.repair.selected)
+  for n in [0,1,2,3]:game.tighten(n)
+  assert(game.repair.step==7)
+  game.choose(0)
+  game.close()
+  game.repair.step=0
+  game.restore()
+  assert(game.repair.step==8)
+  game.interact()
+  game.choose(1)
+  game.tighten(0)
+  game.tighten(1)
+  assert(game.repair.bolts.size()==1)
+  for n in [2,1,3]:game.tighten(n)
+  game.choose(0)
+  game.choose(0)
+  game._process(4.1)
+  game.choose(1)
+  game.player=Vector3(-2,0,4)
+  game.interact()
+  game.choose(0)
+  assert(game.repair.step==13)
+  game.close()
+  print('PASS: lang=',lang,' final step=',game.repair.step)
+  await process_frame
+ quit()

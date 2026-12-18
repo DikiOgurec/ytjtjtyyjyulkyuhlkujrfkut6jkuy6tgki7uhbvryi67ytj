@@ -1,0 +1,162 @@
+{
+  "subtitle": [
+    "Marine Engineering Simulator",
+    "Симулятор суднового механіка",
+    "Симулятор судового механика"
+  ],
+  "new": [
+    "New Game",
+    "Нова гра",
+    "Новая игра"
+  ],
+  "resume": [
+    "Continue",
+    "Продовжити",
+    "Продолжить"
+  ],
+  "load": [
+    "Load Game",
+    "Завантажити гру",
+    "Загрузить игру"
+  ],
+  "settings": [
+    "Settings",
+    "Налаштування",
+    "Настройки"
+  ],
+  "credits": [
+    "Credits",
+    "Автори",
+    "Авторы"
+  ],
+  "back": [
+    "Back",
+    "Назад",
+    "Назад"
+  ],
+  "select": [
+    "Select",
+    "Вибрати",
+    "Выбрать"
+  ],
+  "navigate": [
+    "Navigate",
+    "Навігація",
+    "Навигация"
+  ],
+  "port": [
+    "Veyra Harbor",
+    "Гавань Вейра",
+    "Гавань Вейра"
+  ],
+  "language": [
+    "Language",
+    "Мова",
+    "Язык"
+  ],
+  "sound": [
+    "Sound",
+    "Звук",
+    "Звук"
+  ],
+  "full": [
+    "Fullscreen",
+    "На весь екран",
+    "На весь экран"
+  ],
+  "volume": [
+    "Master volume",
+    "Гучність",
+    "Громкость"
+  ],
+  "fov": [
+    "Field of view",
+    "Поле зору",
+    "Поле зрения"
+  ],
+  "sens": [
+    "Look sensitivity",
+    "Чутливість огляду",
+    "Чувствительность обзора"
+  ],
+  "quality": [
+    "Graphics preset",
+    "Якість графіки",
+    "Качество графики"
+  ],
+  "levels": [
+    [
+      "Low",
+      "Medium",
+      "High",
+      "Ultra"
+    ],
+    [
+      "Низька",
+      "Середня",
+      "Висока",
+      "Ультра"
+    ],
+    [
+      "Низкое",
+      "Среднее",
+      "Высокое",
+      "Ультра"
+    ]
+  ],
+  "slot": [
+    "Save slot",
+    "Слот",
+    "Слот"
+  ],
+  "free": [
+    "Empty",
+    "Вільно",
+    "Пусто"
+  ],
+  "broken": [
+    "Unreadable save",
+    "Пошкоджено",
+    "Повреждено"
+  ],
+  "stage": [
+    "The First Shift",
+    "Перша зміна",
+    "Первая смена"
+  ],
+  "replace": [
+    "Replace this save?",
+    "Перезаписати збереження?",
+    "Перезаписать сохранение?"
+  ],
+  "about": [
+    "An original marine engineering game. Built with Godot 4.8 and React.",
+    "Оригінальна гра про суднову механіку. Створена на Godot 4.8 та React.",
+    "Оригинальная игра о судовой механике. Создана на Godot 4.8 и React."
+  ],
+  "art": [
+    "Design, code & procedural sound: OpenAI assistant • AI-generated harbor artwork • Barlow by Jeremy Tribby • Lucide icons",
+    "Дизайн, код і звук: асистент OpenAI • Гавань: ШІ • Barlow: Jeremy Tribby • Значки Lucide",
+    "Дизайн, код и звук: ассистент OpenAI • Гавань: ИИ • Barlow: Jeremy Tribby • Значки Lucide"
+  ],
+  "loading": [
+    "Entering Pier 04",
+    "Причал 04",
+    "Причал 04"
+  ],
+  "error": [
+    "Cannot start. Check WebGL 2 and browser storage.",
+    "Помилка запуску. Перевірте WebGL 2 і сховище браузера.",
+    "Ошибка запуска. Проверьте WebGL 2 и хранилище браузера."
+  ],
+  "quit": [
+    "Exit",
+    "Вийти",
+    "Выход"
+  ],
+  "download": [
+    "Download Windows x64 · Unverified build",
+    "Завантажити для Windows x64 · Без перевірки",
+    "Скачать для Windows x64 · Без проверки"
+  ]
+}
